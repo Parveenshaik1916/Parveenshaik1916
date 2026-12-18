@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi 👋, I'm Parveen Shaik
 
-<!--
-**Parveenshaik1916/Parveenshaik1916** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist | Hyderabad, India
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering graduate passionate about Data Science, Data Analytics, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+
+- 🎓 B.Tech in Computer Science Engineering
+- 📊 Interested in Data Analysis and Data Science
+- 🌱 Currently improving my skills in Python, SQL and Machine Learning
+- 🎯 Aspiring to build data-driven solutions and grow as a Data Scientist
+
+🛠️ Technical Skills
+
+- Programming: Python, SQL
+- Data Analysis: Pandas, NumPy
+- Visualization: Matplotlib, Seaborn, Power BI, Excel
+- Machine Learning: Regression, Classification, Clustering
+
+🎓 Education
+
+- B.Tech – Computer Science Engineering
+- Vijaya Engineering College
+- CGPA: 7.76
+
+📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/parveen-shaik/
